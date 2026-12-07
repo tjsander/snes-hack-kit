@@ -104,3 +104,7 @@ See `examples/boot_screenshot.lua` for a game-agnostic starting point.
 ```
 python3 -m unittest discover -s tests -t .
 ```
+
+## License
+
+MIT. See [LICENSE](LICENSE).
